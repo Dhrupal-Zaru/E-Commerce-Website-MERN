@@ -1,0 +1,62 @@
+.app{
+    max-width: 800px;
+    margin: 4rem auto;
+}
+
+.login {
+    padding: 1rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.login h1{
+    font-size: 2.1rem;
+}
+
+.login p{
+    font-size: 1rem;
+    color: rgb(50, 48, 48);
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.login p:hover{
+    color:rgb(35, 34, 34);
+}
+.loginBody{
+    padding: 3rem 2rem;
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.4rem;
+    border: 1px solid rgb(50, 48, 48);
+    border-radius: 6px;
+}
+
+.loginBody h3{
+    color:  rgb(50, 48, 48);
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.form button{
+    background-color: transparent;
+    color: rgb(50, 48, 48);
+    border: 1px solid rgb(50, 48, 48);
+    padding: 6px 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.form button:hover{
+    border: 1px solid  rgb(50, 48, 48);
+    color:  rgb(50, 48, 48);
+
+}
